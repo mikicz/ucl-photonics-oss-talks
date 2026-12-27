@@ -6,11 +6,11 @@
   "license": "CC-BY-NC-ND-4.0",
   "packageManager": "pnpm@12.30.1",
   "dependencies": {
-    "@slidev/cli": "^51.4.0",
-    "@slidev/client": "51.4.0",
+    "@slidev/cli": "^53.5.1",
+    "@slidev/client": "53.5.1",
     "playwright-chromium": "^1.66.1",
     "slidev-component-progress": "^1.1.0",
-    "slidev-theme-dracula": "^0.2.0"
+    "slidev-theme-dracula": "^0.2.5"
   },
   "scripts": {
     "dev": "slidev"
