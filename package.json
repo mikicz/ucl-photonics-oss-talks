@@ -8,7 +8,7 @@
   "dependencies": {
     "@slidev/cli": "^51.4.0",
     "@slidev/client": "51.4.0",
-    "playwright-chromium": "^1.51.1",
+    "playwright-chromium": "^1.66.1",
     "slidev-component-progress": "^1.1.0",
     "slidev-theme-dracula": "^0.2.0"
   },
