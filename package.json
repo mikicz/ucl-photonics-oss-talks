@@ -4,8 +4,10 @@
   "main": "index.js",
   "author": "Mikuláš Poul <mikulaspoul@gmail.com>",
   "license": "CC-BY-NC-ND-4.0",
+  "packageManager": "pnpm@12.31.0",
   "dependencies": {
     "@slidev/cli": "^51.4.0",
+    "@slidev/client": "51.4.0",
     "playwright-chromium": "^1.51.1",
     "slidev-component-progress": "^1.1.0",
     "slidev-theme-dracula": "^0.2.0"
